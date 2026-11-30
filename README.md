@@ -195,6 +195,6 @@ Hardware:    ThinkPad X1 Carbon + Ryzen 9 / RTX 4090
 
 ### `0x06` // CONTRIBUTION TELEMETRY
 
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
+<img src="https://raw.githubusercontent.com/FlurinMatteo/FlurinMatteo/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
 
 </div>
